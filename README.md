@@ -60,6 +60,10 @@ Folio checks for a new version by itself once a day. When there is one, it shows
 - Compile problems listed with the line they refer to
 - Engine included (Tectonic): the first compile of a document downloads the LaTeX packages it uses, once
 
+**Text and Markdown**
+- Open and write `.txt` and `.md` files in their own tab: encoding and line endings stay as they were
+- Markdown preview beside the text (tables, checklists, images, formulas) and export to PDF with one click
+
 **Everything else**
 - English or Italian interface; light and dark themes with customisable colours
 - Unsaved changes recovered if Folio or the PC closes unexpectedly; a backup copy of every file you overwrite
@@ -137,6 +141,10 @@ Folio controlla da solo, una volta al giorno, se c'è una versione nuova. Quando
 - Il PDF si aggiorna accanto al codice; con un clic passi dal sorgente al punto del PDF e viceversa (SyncTeX)
 - Problemi della compilazione elencati con la riga a cui si riferiscono
 - Motore incluso (Tectonic): la prima compilazione di un documento scarica, una volta sola, i pacchetti LaTeX che usa
+
+**Testo e Markdown**
+- Apri e scrivi file `.txt` e `.md` in una scheda: codifica e a capo restano quelli del file
+- Anteprima del Markdown accanto al testo (tabelle, liste di cose da fare, immagini, formule) ed esportazione in PDF con un clic
 
 **Il resto**
 - Interfaccia in italiano o in inglese; temi chiaro e scuro con colori personalizzabili
