@@ -1,6 +1,6 @@
 # Folio
 
-**PDF and LaTeX in one place.** Read, annotate, sign, fill in and edit PDFs; write and compile LaTeX projects. Everything runs on your PC: no account, no subscription, no file is ever uploaded anywhere.
+**PDF and LaTeX in one place.** Read, annotate, sign, fill in and edit PDFs; write and compile LaTeX projects. Windows and Mac. Everything runs on your computer: no account, no subscription, no file is ever uploaded anywhere.
 
 [**⬇ Download the latest version**](../../releases/latest) · [Italiano ↓](#italiano)
 
@@ -15,6 +15,14 @@
 **Requirements:** Windows 10 or 11, 64-bit. About 400 MB of disk space.
 
 During installation you can choose to open PDFs and `.tex` files with Folio and to add a desktop shortcut.
+
+### Mac
+
+1. Download `Folio-X.Y.Z-mac-arm64.dmg` for a Mac with Apple Silicon (M1 or later, from late 2020) or `Folio-X.Y.Z-mac-x86_64.dmg` for an Intel Mac (Apple menu › About This Mac › *Chip* or *Processor*).
+2. Open the `.dmg` and drag **Folio** onto **Applications**.
+3. The first time, macOS says it can't verify the developer (Folio isn't notarized by Apple): click **Done**, then open **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to Folio. On macOS 14 or earlier, right-click Folio › **Open** is enough. You only do this once: updates install by themselves.
+
+**Requirements:** macOS 11 Big Sur or later. To open PDFs, `.tex`, `.md` and `.txt` files with Folio by default: right-click a file › **Get Info** › *Open with* › Folio › **Change All…**.
 
 ## Updates
 
@@ -51,7 +59,7 @@ Folio checks for a new version by itself once a day. When there is one, it shows
 - Export pages as images; convert PDF ⇄ Word (Word → PDF uses Microsoft Word or LibreOffice, if installed)
 - Compress a PDF (three levels, with the size before and after)
 - Protect with a password, with optional limits on printing, copying and editing
-- Make scans searchable (OCR with the Windows OCR engine, on your PC)
+- Make scans searchable (OCR with the system's engine: Windows OCR or macOS Vision, on your computer)
 - Compare two PDFs: added, removed and changed words highlighted side by side
 
 **LaTeX**
@@ -70,7 +78,7 @@ Folio checks for a new version by itself once a day. When there is one, it shows
 
 ## Your data
 
-- Settings, signatures and profile: `%APPDATA%\Folio`. Backups of overwritten files: `%LOCALAPPDATA%\Folio\backup`.
+- Settings, signatures and profile: `%APPDATA%\Folio` (Mac: `~/Library/Application Support/Folio`). Backups of overwritten files: `%LOCALAPPDATA%\Folio\backup` (Mac: `…/Folio/local/backup`).
 - Folio connects to the internet only to check for updates (GitHub) and, for LaTeX, to download missing packages.
 - Uninstall from **Windows Settings › Apps**: you can choose whether to keep your data.
 
@@ -84,7 +92,7 @@ If something doesn't work, open the menu **Error log…**, copy it and send it t
 
 # Folio (italiano)
 
-**PDF e LaTeX in un solo posto.** Leggi, annota, firma, compila e modifica i PDF; scrivi e compila progetti LaTeX. Tutto gira sul tuo PC: niente account, niente abbonamenti, nessun file viene mai caricato da qualche parte.
+**PDF e LaTeX in un solo posto.** Leggi, annota, firma, compila e modifica i PDF; scrivi e compila progetti LaTeX. Windows e Mac. Tutto gira sul tuo computer: niente account, niente abbonamenti, nessun file viene mai caricato da qualche parte.
 
 [**⬇ Scarica l'ultima versione**](../../releases/latest)
 
@@ -97,6 +105,14 @@ If something doesn't work, open the menu **Error log…**, copy it and send it t
 **Requisiti:** Windows 10 o 11 a 64 bit. Circa 400 MB di spazio su disco.
 
 Durante l'installazione puoi scegliere di aprire PDF e file `.tex` con Folio e di creare il collegamento sul desktop.
+
+### Mac
+
+1. Scarica `Folio-X.Y.Z-mac-arm64.dmg` per un Mac con Apple Silicon (M1 o successivi, da fine 2020) oppure `Folio-X.Y.Z-mac-x86_64.dmg` per un Mac Intel (menu Apple › Informazioni su questo Mac › *Chip* o *Processore*).
+2. Apri il `.dmg` e trascina **Folio** su **Applicazioni**.
+3. La prima volta macOS dice che non può verificare lo sviluppatore (Folio non è autenticato da Apple): fai **Fine**, poi apri **Impostazioni di Sistema › Privacy e sicurezza**, scorri in basso e fai **Apri comunque** accanto a Folio. Su macOS 14 o precedenti basta tasto destro su Folio › **Apri**. Si fa una volta sola: gli aggiornamenti si installano da soli.
+
+**Requisiti:** macOS 11 Big Sur o successivi. Per aprire sempre PDF, `.tex`, `.md` e `.txt` con Folio: tasto destro su un file › **Ottieni informazioni** › *Apri con* › Folio › **Modifica tutto…**.
 
 ## Aggiornamenti
 
@@ -133,7 +149,7 @@ Folio controlla da solo, una volta al giorno, se c'è una versione nuova. Quando
 - Esporta le pagine come immagini; converti PDF ⇄ Word (da Word a PDF serve Microsoft Word o LibreOffice installato)
 - Comprimi un PDF (tre livelli, con il peso prima e dopo)
 - Proteggi con password, con eventuali limiti a stampa, copia e modifiche
-- Rendi ricercabili le scansioni (OCR di Windows, sul tuo PC)
+- Rendi ricercabili le scansioni (OCR del sistema: quello di Windows o Vision di macOS, sul tuo computer)
 - Confronta due PDF: parole aggiunte, tolte e cambiate evidenziate fianco a fianco
 
 **LaTeX**
@@ -152,7 +168,7 @@ Folio controlla da solo, una volta al giorno, se c'è una versione nuova. Quando
 
 ## I tuoi dati
 
-- Impostazioni, firme e profilo: `%APPDATA%\Folio`. Copie di sicurezza dei file sovrascritti: `%LOCALAPPDATA%\Folio\backup`.
+- Impostazioni, firme e profilo: `%APPDATA%\Folio` (Mac: `~/Library/Application Support/Folio`). Copie di sicurezza dei file sovrascritti: `%LOCALAPPDATA%\Folio\backup` (Mac: `…/Folio/local/backup`).
 - Folio si collega a internet solo per controllare gli aggiornamenti (GitHub) e, per LaTeX, per scaricare i pacchetti mancanti.
 - Si disinstalla da **Impostazioni di Windows › App**: puoi scegliere se tenere i tuoi dati.
 
